@@ -1,0 +1,44 @@
+{
+  "name": "homebridge-desearch",
+  "displayName": "Desearch Firmware Release Notes",
+  "type": "module",
+  "version": "0.1.0",
+  "description": "Check public vendor firmware release notes and use the match as a Home automation signal.",
+  "author": "Desearch",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Desearch-ai/homebridge-desearch.git"
+  },
+  "bugs": {
+    "url": "https://www.desearch.ai/contact"
+  },
+  "keywords": [
+    "homebridge-plugin",
+    "supports-hap"
+  ],
+  "main": "dist/index.js",
+  "files": [
+    "dist/*.js",
+    "config.schema.json",
+    "LICENSE-template"
+  ],
+  "engines": {
+    "node": "^24.16.0",
+    "homebridge": "2.5.1"
+  },
+  "packageManager": "npm@11.13.0",
+  "scripts": {
+    "build": "node -e \"require('node:fs').rmSync('dist', { recursive: true, force: true })\" && tsc",
+    "lint": "eslint . --max-warnings=0",
+    "test": "npm run build && node --test"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "@types/node": "24.12.2",
+    "eslint": "10.16.0",
+    "homebridge": "2.5.1",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.74.0"
+  }
+}

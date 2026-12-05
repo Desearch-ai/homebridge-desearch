@@ -1,0 +1,39 @@
+{
+  "pluginAlias": "DesearchFirmwareReleaseNotes",
+  "pluginType": "platform",
+  "singular": true,
+  "strictValidation": true,
+  "schema": {
+    "type": "object",
+    "required": ["documentationHostname", "releaseNotesPath", "deviceFamily", "releaseIdentifier"],
+    "properties": {
+      "documentationHostname": {
+        "type": "string",
+        "title": "Official documentation hostname",
+        "description": "Enter the public vendor hostname only, such as shelly-api-docs.shelly.cloud.",
+        "maxLength": 253
+      },
+      "releaseNotesPath": {
+        "type": "string",
+        "title": "Release notes page path",
+        "description": "Enter the exact page path, such as /gen2/changelog/. Leave out the hostname, query and fragment.",
+        "pattern": "^/.+",
+        "maxLength": 500
+      },
+      "deviceFamily": {
+        "type": "string",
+        "title": "Device family",
+        "description": "Enter the public name as written in the vendor documentation.",
+        "minLength": 1,
+        "maxLength": 100
+      },
+      "releaseIdentifier": {
+        "type": "string",
+        "title": "Exact release identifier",
+        "description": "Enter the complete release identifier, including its prefix or suffix if the vendor uses one.",
+        "minLength": 1,
+        "maxLength": 80
+      }
+    }
+  }
+}

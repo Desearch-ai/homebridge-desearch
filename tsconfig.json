@@ -1,0 +1,24 @@
+// Adapted from the official Homebridge plugin template.
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": [
+      "ES2025"
+    ],
+    "rootDir": "src",
+    "module": "nodenext",
+    "moduleResolution": "nodenext",
+    "strict": true,
+    "skipLibCheck": true,
+    "outDir": "dist",
+    "allowSyntheticDefaultImports": true,
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "types": [
+      "node"
+    ]
+  },
+  "include": [
+    "src"
+  ]
+}
